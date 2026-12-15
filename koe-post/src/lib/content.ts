@@ -4,7 +4,7 @@ export const app = {
   name: "こえポスト",
   tagline: "きみの「こえ」を、ひみつのポストに。",
   operator: "NPO法人ミライラボネクシア",
-  publicSite: "https://mirailabo-nexia.skma.asia",
+  publicSite: "https://www.mirailabnexia.org",
 };
 
 export const categories: { id: Category; label: string; sub: string; icon: string }[] = [

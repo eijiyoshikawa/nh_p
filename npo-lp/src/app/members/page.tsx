@@ -62,7 +62,7 @@ export default function MembersPage() {
             rel="noopener noreferrer"
             className="mt-4 inline-block text-sm font-semibold text-accent-green-dark hover:underline"
           >
-            公開サイト mirailabo-nexia.skma.asia を開く →
+            公開サイト mirailabnexia.org を開く →
           </a>
         </section>
 

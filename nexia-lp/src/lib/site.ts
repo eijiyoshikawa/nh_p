@@ -6,7 +6,7 @@ import type { IconName } from "@/components/Icon";
 // トーン：枚方に住む親世代に向けて、やわらかく・気軽に。
 // =============================================================================
 
-export const siteUrl = "https://mirailabo-nexia.skma.asia";
+export const siteUrl = "https://www.mirailabnexia.org";
 
 export const org = {
   name: "NPO法人ミライラボネクシア",

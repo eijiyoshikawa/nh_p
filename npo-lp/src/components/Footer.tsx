@@ -25,7 +25,7 @@ export default function Footer() {
       <SocialLinks variant="dark" className="mb-4 justify-center" />
       <p className="mb-4">
         <a href={publicSiteUrl} target="_blank" rel="noopener noreferrer" className="text-green-300 hover:text-green-200">
-          公式サイト：mirailabo-nexia.skma.asia
+          公式サイト：mirailabnexia.org
         </a>
       </p>
       <p>&copy; {new Date().getFullYear()} ひらかた子ども食堂支援NPO</p>
