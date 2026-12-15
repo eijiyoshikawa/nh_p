@@ -24,7 +24,7 @@
 cd nexia-lp
 npm install
 npm run dev
-vercel deploy --prod   # 初回のみ事前に vercel link（プロジェクト nexia-lp）
+# 本番反映は main に push するだけ（Vercel nexia-lp が Git 連携済み）
 ```
 
 ---
@@ -41,7 +41,7 @@ vercel deploy --prod   # 初回のみ事前に vercel link（プロジェクト 
 cd npo-lp
 npm install
 npm run dev     # localhost:3000
-vercel deploy --prod   # 本番反映（GitHub連携が切れているため手動）
+# 本番反映は main に push するだけ（Vercel npo-hirakata が Git 連携済み）
 ```
 
 詳細・手動作業（写真のDrive共有、Upstash設定、デプロイ手順）は `npo-lp/HANDOFF.md`。

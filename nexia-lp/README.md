@@ -69,19 +69,11 @@ npm run lint
 
 ## デプロイ（Vercel）
 
-Vercel プロジェクト `nexia-lp`（旧名 mirai-lab-nexia、ID は同じ）は作成済み。
-ローカルからは一度だけ `vercel link` で紐づけ、以降は `vercel deploy --prod`。
+Vercel プロジェクト `nexia-lp`（旧名 mirai-lab-nexia、ID は同じ）は GitHub `eijiyoshikawa/nh_p` に接続済み
+（Root Directory = `nexia-lp`、Production Branch = `main`）。**`main` に push すれば自動で本番反映**される。
+`nexia-lp/` 以下に変更がないコミットは `vercel.json` の ignoreCommand でビルドをスキップ（一覧では Canceled 表示）。
 
-```bash
-cd ~/npo_hirakata/nexia-lp
-vercel link       # 対話: eijiyoshikawa's projects → 既存の nexia-lp を選択
-vercel deploy --prod
-```
-
-2回目以降は `git pull origin main && vercel deploy --prod`。
-
-> GitHub 連携（push で自動デプロイ）を有効にするには https://github.com/apps/vercel で
-> Vercel GitHub App を `npo_hirakata` にインストールし、Vercel の Settings → Git で接続。
+手動で出す場合はリポジトリ直下（`nexia-lp/` の中ではない）で `vercel deploy --prod`。
 
 ---
 

@@ -17,7 +17,7 @@
 
 | プロジェクト | Root Directory | Production Branch | 備考 |
 |---|---|---|---|
-| `nexia-lp`（旧名 mirai-lab-nexia） | `nexia-lp` | `main` | **Git 未接続**。下記の手順で接続する |
+| `nexia-lp`（旧名 mirai-lab-nexia） | `nexia-lp` | `main` | 接続済み（2026-12-15） |
 | `npo-hirakata` | `npo-lp` | `main` | |
 | `hirakata-kids` | `hirakata-kids` | `media_start` | |
 

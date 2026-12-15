@@ -17,7 +17,7 @@ NPO法人ミライラボネクシア（2026年秋設立予定・枚方市）の*
 - [ ] 連携先ロゴ（`partners` セクションにプレースホルダーあり）
 - [ ] 写真素材（現状は図形・絵文字のみ）
 - [x] Vercel プロジェクト `nexia-lp`（旧名 mirai-lab-nexia）作成・デプロイ済み → https://mirailabo-nexia.skma.asia
-- [x] ローカル `vercel link` 済み。GitHub App も復旧 → `vercel git connect` で Git 接続すれば push だけで本番反映（`docs/vercel-github-integration.md`）
+- [x] Vercel × GitHub 接続済み（2026-12-15、`eijiyoshikawa/nh_p`・Root Directory `nexia-lp`）→ main に push するだけで本番反映
 - [x] 独自ドメイン https://mirailabo-nexia.skma.asia 設定完了（Xserver CNAME → 3abd155664061ee4.vercel-dns-016.com、Vercel で Valid 確認済み）
 - [x] 正式ドメイン https://www.mirailabnexia.org を追加（apex mirailabnexia.org → www へ 308）。サイト内URL（canonical・OGP・sitemap）は www に統一
 
