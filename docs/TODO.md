@@ -8,7 +8,7 @@
 |---|---|---|---|
 | ✅ A-1 | 手元のリモートURLを新リポジトリ名に更新：`cd ~/npo_hirakata && git remote set-url origin https://github.com/eijiyoshikawa/nh_p.git` | ターミナル | 1分 |
 | ✅ A-2 | GitHub のデフォルトブランチを `main` に変更（Settings → General → Default branch） | GitHub | 1分 |
-| ⬜ A-3 | **Vercel `nexia-lp`（旧名 mirai-lab-nexia）だけ Git 未接続**。他3プロジェクト（npo-hirakata / hirakata-kids / koe-post）は `nh_p` に接続済みで正常。手順：① Settings → **Build and Deployment** → Root Directory に `nexia-lp` を入れて Save（General ではなくこちら。順番厳守：先に設定しないと接続直後のビルドが失敗する）② Settings → Git → Connect Git Repository → GitHub → `eijiyoshikawa/nh_p` ③ Production Branch が `main` か確認 | Vercel | 5分 |
+| ⬜ A-3 | **Vercel `nexia-lp`（旧名 mirai-lab-nexia）だけ Git 未接続**。他3プロジェクトは `nh_p` に接続済み。① Root Directory = `nexia-lp` は **2026-12-15 に API で設定済み**（GitHub の commit 指定で本番デプロイも成功）。残り：② Settings → Git → Connect Git Repository → GitHub → `eijiyoshikawa/nh_p` ③ Production Branch が `main` か確認。※手元から `vercel deploy --prod` する場合はリポジトリ直下で実行 | Vercel | 3分 |
 | ⬜ A-3b | 古い PR #2（4月・hirakata-kids の CVE 対応）を Close。中身は media_start に別途反映済みで不要（`next 16.2.4` / `next-mdx-remote ^6` 適用済み） | GitHub | 1分 |
 | ⬜ A-4 | 過去に会話で共有した API キーをローテーション（Gemini・Groq・GitHub PAT）。漏えい扱いで再発行し、古いものは無効化 | 各サービス | 15分 |
 | ⬜ A-5 | GitHub → Settings → Code security で Dependabot alerts / security updates を ON | GitHub | 1分 |
