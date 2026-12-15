@@ -3,7 +3,7 @@
 枚方市内の子ども食堂を支援するNPO法人（2026年秋設立予定）の公式LP。
 **パスワードなし・誰でも見られる**団体の顔。メンバー限定の `../npo-lp/` とは別プロジェクト。
 
-- 本番URL: https://www.mirailabnexia.org（mirailabnexia.org は www へ 308 リダイレクト。旧URL mirailabo-nexia.skma.asia も有効。Vercel プロジェクト **`nexia-lp`**。旧URL mirai-lab-nexia.vercel.app も引き続き有効）
+- 本番URL: https://www.mirailabnexia.org（mirailabnexia.org は www へ 308 リダイレクト。旧URL mirailabo-nexia.skma.asia は vercel.json の redirects で www へ 308 転送。Vercel プロジェクト **`nexia-lp`**。旧URL mirai-lab-nexia.vercel.app も引き続き有効）
 - コンセプト: 「子ども食堂を、枚方のブランドに。」
 - 技術: Next.js 16（App Router）, React 19, Tailwind CSS v4, TypeScript
 - 配色: ラボブルー `#2457C5` × サンライズイエロー `#FFB703`（npo-lp の緑とは差別化）

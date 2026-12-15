@@ -4,5 +4,20 @@
   "installCommand": "npm ci",
   "buildCommand": "npm run build",
   "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)*.md' ':(exclude)HANDOFF.md'",
-  "regions": ["hnd1"]
+  "regions": [
+    "hnd1"
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mirailabo-nexia.skma.asia"
+        }
+      ],
+      "destination": "https://www.mirailabnexia.org/:path*",
+      "permanent": true
+    }
+  ]
 }
